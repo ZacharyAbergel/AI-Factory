@@ -1,0 +1,16 @@
+{
+	"compilerOptions": {
+		"checkJs": true,
+		"module": "preserve",
+		"resolveJsonModule": true,
+		"noImplicitAny": true,
+		"lib": ["ESNext", "DOM", "DOM.Iterable"],
+		"paths": {
+			"@src/*": ["./src/*"],
+			"@lib/*": ["./lib/*"]
+		},
+		"target": "ES2022"
+	},
+	"include": ["**/*.js", "**/*.d.ts"],
+	"exclude": ["lib/Matter.js", "build"]
+}

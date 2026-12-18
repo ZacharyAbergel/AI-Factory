@@ -1,0 +1,132 @@
+[
+	{
+		"id": "beginner-engineer",
+		"name": "Beginner Engineer",
+		"cost": 15,
+		"productionRate": 1,
+		"costMultiplier": 1.15,
+		"tier": 1,
+		"iconFamily": "engineer",
+		"iconTier": 1
+	},
+	{
+		"id": "senior-engineer",
+		"name": "Senior Engineer",
+		"cost": 100,
+		"productionRate": 5,
+		"costMultiplier": 1.15,
+		"tier": 2,
+		"iconFamily": "engineer",
+		"iconTier": 3
+	},
+	{
+		"id": "server-rack",
+		"name": "Server Rack",
+		"cost": 500,
+		"productionRate": 20,
+		"costMultiplier": 1.15,
+		"tier": 3,
+		"iconFamily": "server",
+		"iconTier": 1
+	},
+	{
+		"id": "gpu-farm",
+		"name": "GPU Farm",
+		"cost": 2500,
+		"productionRate": 100,
+		"costMultiplier": 1.15,
+		"tier": 4,
+		"iconFamily": "gpu",
+		"iconTier": 2
+	},
+	{
+		"id": "cloud-cluster",
+		"name": "Cloud Cluster",
+		"cost": 12000,
+		"productionRate": 600,
+		"costMultiplier": 1.15,
+		"tier": 5,
+		"iconFamily": "server",
+		"iconTier": 2
+	},
+	{
+		"id": "edge-cluster",
+		"name": "Edge Cluster",
+		"cost": 25000,
+		"productionRate": 1200,
+		"costMultiplier": 1.15,
+		"tier": 6,
+		"iconFamily": "server",
+		"iconTier": 6
+	},
+	{
+		"id": "ai-laboratory",
+		"name": "AI Laboratory",
+		"cost": 60000,
+		"productionRate": 3000,
+		"costMultiplier": 1.15,
+		"tier": 7,
+		"iconFamily": "research",
+		"iconTier": 2
+	},
+	{
+		"id": "neural-network-hub",
+		"name": "Neural Network Hub",
+		"cost": 145000,
+		"productionRate": 7200,
+		"costMultiplier": 1.15,
+		"tier": 8,
+		"iconFamily": "research",
+		"iconTier": 4
+	},
+	{
+		"id": "data-center",
+		"name": "Data Center",
+		"cost": 300000,
+		"productionRate": 16000,
+		"costMultiplier": 1.15,
+		"tier": 9,
+		"iconFamily": "server",
+		"iconTier": 5
+	},
+	{
+		"id": "supercomputer",
+		"name": "Supercomputer",
+		"cost": 750000,
+		"productionRate": 40000,
+		"costMultiplier": 1.15,
+		"tier": 10,
+		"iconFamily": "gpu",
+		"iconTier": 6
+	},
+	{
+		"id": "quantum-computer",
+		"name": "Quantum Computer",
+		"cost": 1500000,
+		"productionRate": 90000,
+		"costMultiplier": 1.15,
+		"tier": 11,
+		"iconFamily": "gpu",
+		"iconTier": 5
+	},
+	{
+		"id": "photon-processor",
+		"name": "Photon Processor",
+		"cost": 6000000,
+		"productionRate": 260000,
+		"costMultiplier": 1.15,
+		"tier": 12,
+		"iconFamily": "research",
+		"iconTier": 7
+	},
+	{
+		"id": "quantum-ai-core",
+		"name": "Quantum AI Core",
+		"cost": 30000000,
+		"productionRate": 1000000,
+		"costMultiplier": 1.15,
+		"tier": 13,
+		"iconFamily": "research",
+		"iconTier": 8
+	}
+]
